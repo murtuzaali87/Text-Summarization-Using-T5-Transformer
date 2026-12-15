@@ -2,7 +2,6 @@
 
 A simple text summarization application built using a fine-tuned T5 Transformer model. Users can enter or paste a conversation, and the application generates a concise summary.
 
-## Project Overview
 
 This project uses a pretrained T5 model fine-tuned for dialogue summarization. It uses FastAPI for the backend and HTML, CSS, and JavaScript for the user interface.
 
@@ -69,7 +68,6 @@ Visit:
 http://127.0.0.1:8000/
 ```
 
-## Note
 
 The fine-tuned model files are not included in this repository. The model must be available locally in the `saved_summary_model` folder before running the application.
 
